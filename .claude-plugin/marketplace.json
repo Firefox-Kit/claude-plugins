@@ -28,6 +28,26 @@
         "ref": "main",
         "sha": "6c7a2c7b5a15cbb918828c7878c226a592985702"
       }
+    },
+    {
+      "name": "source-evidence-assessment",
+      "description": "Judgment procedure and output format for assessing sources and evidence: verification marks on key claims, counting independent origins, a fixed probability scale with separate confidence, and an optional fresh-context verifier agent.",
+      "source": {
+        "source": "github",
+        "repo": "Firefox-Kit/source-evidence-assessment",
+        "ref": "source-evidence-assessment--v0.2.0",
+        "sha": "c75277ddcd8b085890398eb0068d8afe4e9a9c07"
+      }
+    },
+    {
+      "name": "thorough-web-search",
+      "description": "Web-search procedure for research, fact checks, comparisons and finding sources: checks which search tools respond, sets breadth and stopping, diversifies queries, and reads originals instead of snippets or fetch summaries.",
+      "source": {
+        "source": "github",
+        "repo": "Firefox-Kit/thorough-web-search",
+        "ref": "thorough-web-search--v1.0.0",
+        "sha": "e7084385f502bdc21c8b128d20b201b56aedc375"
+      }
     }
   ]
 }
