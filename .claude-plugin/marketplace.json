@@ -45,8 +45,8 @@
       "source": {
         "source": "github",
         "repo": "Firefox-Kit/thorough-web-search",
-        "ref": "thorough-web-search--v1.0.0",
-        "sha": "e7084385f502bdc21c8b128d20b201b56aedc375"
+        "ref": "main",
+        "sha": "d25bffb11aff795b0d6b7deb6e0a2f7062d56731"
       }
     }
   ]

@@ -10,7 +10,7 @@ Plugin marketplace for Claude Code and Cowork, maintained by Firefox-Kit.
 | diogenes | 1.2.3-fk.2 | [Firefox-Kit/diogenes](https://github.com/Firefox-Kit/diogenes), pinned to commit `b178e59` on `develop` |
 | prompt-architect | 3.5.1 | [Firefox-Kit/prompt-architect](https://github.com/Firefox-Kit/prompt-architect), pinned to commit `6c7a2c7` on `main` |
 | source-evidence-assessment | 0.2.0 | [Firefox-Kit/source-evidence-assessment](https://github.com/Firefox-Kit/source-evidence-assessment), pinned to the `source-evidence-assessment--v0.2.0` release commit |
-| thorough-web-search | 1.0.0 | [Firefox-Kit/thorough-web-search](https://github.com/Firefox-Kit/thorough-web-search), pinned to the `thorough-web-search--v1.0.0` release commit |
+| thorough-web-search | 1.1.0 | [Firefox-Kit/thorough-web-search](https://github.com/Firefox-Kit/thorough-web-search), pinned to commit `d25bffb` on `main` |
 
 ## Install
 
