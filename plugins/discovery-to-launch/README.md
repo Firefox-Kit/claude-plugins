@@ -1,4 +1,4 @@
-# product-playbook
+# discovery-to-launch (발견에서 출시까지)
 
 일반 사용자용 소프트웨어 제품을 만드는 Claude Code 프로젝트에서 쓰는 지침과 안내 자료입니다. 프로젝트마다 설정과 컨텍스트 화면에서 직접 넣지 않도록 플러그인 하나에 담았습니다.
 
@@ -13,7 +13,7 @@
 
 ## 설치
 
-1. [claude.ai의 플러그인 화면](https://claude.ai/customize/plugins)에서 마켓플레이스 `Firefox-Kit/claude-plugins`를 추가하고 `product-playbook`을 설치합니다. 마켓플레이스를 이미 추가했다면 **Check for updates**로 새 목록을 불러옵니다.
+1. [claude.ai의 플러그인 화면](https://claude.ai/customize/plugins)에서 마켓플레이스 `Firefox-Kit/claude-plugins`를 추가하고 `discovery-to-launch`을 설치합니다. 마켓플레이스를 이미 추가했다면 **Check for updates**로 새 목록을 불러옵니다.
 2. 지침을 쓸 프로젝트의 프로젝트 대화에서 "지침을 설치해 줘"라고 요청합니다. 칸에 다른 글이 있으면 Claude가 보여 드리고 먼저 여쭙습니다. Claude가 이 스킬을 찾지 못하면 **Project settings > Advanced**에서 **Restart Claude**를 누르고 다시 요청합니다.
 3. 새 스레드를 하나 시작해 "지침이 제대로 들어왔는지 확인해 줘"라고 요청합니다. 받은 지침을 원본과 비교해 알려 드립니다.
 

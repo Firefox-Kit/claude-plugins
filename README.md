@@ -11,7 +11,7 @@ Plugin marketplace for Claude Code and Cowork, maintained by Firefox-Kit.
 | prompt-architect | 3.5.1 | [Firefox-Kit/prompt-architect](https://github.com/Firefox-Kit/prompt-architect), pinned to commit `6c7a2c7` on `main` |
 | source-evidence-assessment | 0.2.0 | [Firefox-Kit/source-evidence-assessment](https://github.com/Firefox-Kit/source-evidence-assessment), pinned to the `source-evidence-assessment--v0.2.0` release commit |
 | thorough-web-search | 1.1.0 | [Firefox-Kit/thorough-web-search](https://github.com/Firefox-Kit/thorough-web-search), pinned to commit `d25bffb` on `main` |
-| product-playbook | 1.0.0 | [plugins/product-playbook](plugins/product-playbook) in this repository (Korean) |
+| discovery-to-launch | 1.0.0 | [plugins/discovery-to-launch](plugins/discovery-to-launch) in this repository (Korean) |
 
 ## Install
 
@@ -29,12 +29,12 @@ claude plugin install diogenes@firefox-kit
 claude plugin install prompt-architect@firefox-kit
 claude plugin install source-evidence-assessment@firefox-kit
 claude plugin install thorough-web-search@firefox-kit
-claude plugin install product-playbook@firefox-kit
+claude plugin install discovery-to-launch@firefox-kit
 ```
 
 These commands install on one machine only.
 For Cowork, cloud sessions and Claude Code projects, add the marketplace `Firefox-Kit/claude-plugins` at [claude.ai/customize/plugins](https://claude.ai/customize/plugins) and install the plugins there.
-`product-playbook` works in projects, so it needs this route; see [its README](plugins/product-playbook/README.md).
+`discovery-to-launch` works in projects, so it needs this route; see [its README](plugins/discovery-to-launch/README.md).
 
 ## Release policy
 
