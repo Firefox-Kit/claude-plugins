@@ -12,15 +12,6 @@
       }
     },
     {
-      "name": "diogenes",
-      "source": {
-        "source": "github",
-        "repo": "Firefox-Kit/diogenes",
-        "ref": "develop",
-        "sha": "b178e5904f04fa0fed09ae843a92eed8634f65f5"
-      }
-    },
-    {
       "name": "prompt-architect",
       "source": {
         "source": "github",
@@ -52,7 +43,15 @@
     {
       "name": "discovery-to-launch",
       "description": "Korean project instructions and a product discovery guide for Claude Code projects that build consumer software: the guide opens when discovery work is planned or judged, and the instructions are saved to a project's settings on request.",
-      "source": "./plugins/discovery-to-launch"
+      "source": {
+        "source": "github",
+        "repo": "Firefox-Kit/discovery-to-launch",
+        "ref": "main",
+        "sha": "9e523af8ff836e782abaeeb1713b67ae0d835960"
+      }
     }
-  ]
+  ],
+  "renames": {
+    "diogenes": null
+  }
 }

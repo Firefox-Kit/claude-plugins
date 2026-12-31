@@ -1,6 +1,0 @@
-{
-  "name": "discovery-to-launch",
-  "version": "1.0.0",
-  "description": "일반 사용자용 소프트웨어 제품을 만드는 프로젝트의 지침과 제품 발견 기법 안내. 안내는 필요할 때 열리고, 지침은 요청하면 프로젝트 설정의 지침 칸에 저장합니다.",
-  "author": { "name": "Firefox-Kit" }
-}
