@@ -48,6 +48,11 @@
         "ref": "main",
         "sha": "d25bffb11aff795b0d6b7deb6e0a2f7062d56731"
       }
+    },
+    {
+      "name": "product-playbook",
+      "description": "Korean project instructions and a product discovery guide for Claude Code projects that build consumer software: the guide opens when discovery work is planned or judged, and the instructions are saved to a project's settings on request.",
+      "source": "./plugins/product-playbook"
     }
   ]
 }
